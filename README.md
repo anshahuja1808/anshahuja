@@ -59,15 +59,15 @@ Leading the growth and development of an independent music and entertainment bra
 
 ### Sales Director | D&A Properties
 
-Helping investors identify high-potential opportunities in Dubai's off-plan and luxury real estate market while focusing on long-term value and strategic investments.
+Helping investors identify high-potential opportunities in Dubai's off-plan and luxury real estate market while focusing on long term value and strategic investments.
 
 ---
 
 ## 2026 Goals
 
-* Build and launch technology-driven real estate tools
+* Build and launch technology driven real estate tools
 * Create a strong portfolio of software and automation projects
-* Contribute to open-source projects
+* Contribute to open source projects
 * Continue growing Saina Records
 * Combine business expertise with technology to create impactful solutions
 
